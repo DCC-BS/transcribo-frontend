@@ -4,7 +4,7 @@
     "ignoreTests": true,
     "extends": ["config:recommended"],
     "internalChecksFilter": "strict",
-    "minimumReleaseAge": "14 days",
+    "minimumReleaseAge": "7 days",
     "automerge": false,
     "prConcurrentLimit": 2,
     "packageRules": [
