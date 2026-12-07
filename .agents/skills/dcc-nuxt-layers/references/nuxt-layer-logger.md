@@ -334,12 +334,12 @@ export default defineNuxtConfig({
 - `stackTraceLimit`: Number of stack frames to include.
 - `logAllRequests`: If `true`, logs all HTTP requests. If `false`, logs only failed requests (4xx/5xx).
 - `breadcrumbs`: Configuration for breadcrumb tracking.
-  - `enabled`: Enable/disable breadcrumb collection.
-  - `maxBreadcrumbs`: Maximum number of breadcrumbs to store in memory.
-  - `autoCollect`: Automatic tracking settings.
-    - `navigation`: Track route changes.
-    - `xhr`: Track HTTP requests (`fetch`, `$fetch`).
-      :::
+    - `enabled`: Enable/disable breadcrumb collection.
+    - `maxBreadcrumbs`: Maximum number of breadcrumbs to store in memory.
+    - `autoCollect`: Automatic tracking settings.
+        - `navigation`: Track route changes.
+        - `xhr`: Track HTTP requests (`fetch`, `$fetch`).
+          :::
 
 ## Pino Logger Implementation (`pino-logger`)
 

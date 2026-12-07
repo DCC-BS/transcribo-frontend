@@ -195,25 +195,25 @@ Set these environment variables:
 ### Azure AD Setup
 
 1. **Create an App Registration** in Azure Portal:
-   - Go to Azure Active Directory → App registrations
-   - Click "New registration"
-   - Set a name for your application
-   - Choose "Accounts in this organizational directory only"
+    - Go to Azure Active Directory → App registrations
+    - Click "New registration"
+    - Set a name for your application
+    - Choose "Accounts in this organizational directory only"
 
 2. **Configure Authentication**:
-   - Add platform: Web
-   - Add redirect URI: `https://your-app.com/auth/callback`
-   - Enable ID tokens and access tokens
+    - Add platform: Web
+    - Add redirect URI: `https://your-app.com/auth/callback`
+    - Enable ID tokens and access tokens
 
 3. **Note the Application Details**:
-   - Copy the "Application (client) ID" → `NUXT_AZURE_AUTH_CLIENT_ID`
-   - Copy the "Directory (tenant) ID" → `NUXT_AZURE_AUTH_TENANT_ID`
-   - Create a client secret → `NUXT_AZURE_AUTH_CLIENT_SECRET`
-   - Copy the "Application (client) ID" of the backend API → `NUXT_AZURE_AUTH_API_CLIENT_ID`
+    - Copy the "Application (client) ID" → `NUXT_AZURE_AUTH_CLIENT_ID`
+    - Copy the "Directory (tenant) ID" → `NUXT_AZURE_AUTH_TENANT_ID`
+    - Create a client secret → `NUXT_AZURE_AUTH_CLIENT_SECRET`
+    - Copy the "Application (client) ID" of the backend API → `NUXT_AZURE_AUTH_API_CLIENT_ID`
 
 4. **Configure API Permissions** (if accessing Azure APIs):
-   - Add required Microsoft Graph permissions
-   - Grant admin consent if required
+    - Add required Microsoft Graph permissions
+    - Grant admin consent if required
 
 ### How It Works
 
