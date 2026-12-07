@@ -218,28 +218,28 @@ Add code to `dcc-backend-common` when it is:
 
 1. **Clone the repository:**
 
-   ```bash
-   git clone https://github.com/DCC-BS/dcc-backend-common.git
-   cd dcc-backend-common
-   ```
+    ```bash
+    git clone https://github.com/DCC-BS/dcc-backend-common.git
+    cd dcc-backend-common
+    ```
 
 2. **Create a new module** in the appropriate location:
 
-   ```
-   src/dcc_backend_common/
-   ├── config/           # Configuration utilities
-   ├── logger/           # Logging utilities
-   ├── fastapi_health_probes/  # Health check endpoints
-   └── your_module/      # Your new module
-       ├── __init__.py
-       └── implementation.py
-   ```
+    ```
+    src/dcc_backend_common/
+    ├── config/           # Configuration utilities
+    ├── logger/           # Logging utilities
+    ├── fastapi_health_probes/  # Health check endpoints
+    └── your_module/      # Your new module
+        ├── __init__.py
+        └── implementation.py
+    ```
 
 3. **Follow the existing patterns:**
-   - Use type hints everywhere
-   - Write Google-style docstrings
-   - Export public APIs in `__init__.py`
-   - Keep dependencies minimal
+    - Use type hints everywhere
+    - Write Google-style docstrings
+    - Export public APIs in `__init__.py`
+    - Keep dependencies minimal
 
 4. **Add tests** in the `tests/` directory
 

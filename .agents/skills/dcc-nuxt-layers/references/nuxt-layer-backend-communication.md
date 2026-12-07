@@ -138,12 +138,12 @@ and ensures type correctness throughout the chain.
    (can't change body type again).
 
 2. **After `withFetcher`**: The response type changes, so:
-   - `withBodyProvider` is removed (can't change body type after fetcher is set)
-   - `withFetcher` is removed (fetcher is already configured)
+    - `withBodyProvider` is removed (can't change body type after fetcher is set)
+    - `withFetcher` is removed (fetcher is already configured)
 
 3. **After `postMap`**: The response type is transformed, so:
-   - `withBodyProvider` is removed (can't change body type after transformations start)
-   - `withFetcher` is removed (can't change fetcher after transformations start)
+    - `withBodyProvider` is removed (can't change body type after transformations start)
+    - `withFetcher` is removed (can't change fetcher after transformations start)
 
 4. **`withMethod` and `extendFetchOptions`**: Always available for further configuration
 
@@ -250,19 +250,19 @@ flowchart TD
 When a handler built with `backendHandlerBuilder()` is executed, the flow is:
 
 1. **Configuration Phase** (at build time)
-   - Builder methods are chained to configure the handler
-   - Each method returns a new immutable builder instance
-   - Extensions are composed but not executed yet
+    - Builder methods are chained to configure the handler
+    - Each method returns a new immutable builder instance
+    - Extensions are composed but not executed yet
 
 2. **Execution Phase** (when the handler receives a request)
-   - Parse and build the URL based on `build()` input
-   - Validate `API_URL` is configured
-   - Call body provider to get request body
-   - Determine HTTP method (from `withMethod` or inherited)
-   - Apply `extendFetchOptions` extensions in order (each wraps the previous)
-   - Make HTTP request using the fetcher
-   - Apply `postMap` transformations in order (each transforms the previous)
-   - Return the final response or handle errors
+    - Parse and build the URL based on `build()` input
+    - Validate `API_URL` is configured
+    - Call body provider to get request body
+    - Determine HTTP method (from `withMethod` or inherited)
+    - Apply `extendFetchOptions` extensions in order (each wraps the previous)
+    - Make HTTP request using the fetcher
+    - Apply `postMap` transformations in order (each transforms the previous)
+    - Return the final response or handle errors
 
 ```typescript
 // This handler...
@@ -347,12 +347,12 @@ export default backendHandlerBuilder()
 **Parameters:**
 
 - `fn(options)` - Receives `FetcherOptions<TBody>` containing:
-  - `url` - Full URL (API_URL + path)
-  - `method` - HTTP method
-  - `body` - Request body
-  - `headers` - Headers object
-  - `event` - H3 event object
-  - Returns `Promise<FetcherOptions<TBody>>` - Extended options
+    - `url` - Full URL (API_URL + path)
+    - `method` - HTTP method
+    - `body` - Request body
+    - `headers` - Headers object
+    - `event` - H3 event object
+    - Returns `Promise<FetcherOptions<TBody>>` - Extended options
 
 **Use cases:**
 
@@ -390,8 +390,8 @@ export default backendHandlerBuilder()
 **Parameters:**
 
 - `fn(event)` - A function that receives the H3 event and returns the body
-  - `event` - H3 event object
-  - Returns `Promise<TNewBody>` - The body to send (can transform the type)
+    - `event` - H3 event object
+    - Returns `Promise<TNewBody>` - The body to send (can transform the type)
 
 **Use cases:**
 
@@ -429,7 +429,7 @@ export default backendHandlerBuilder()
 **Parameters:**
 
 - `fn(options)` - A fetcher function that receives `FetcherOptions<TBody>`
-  - Returns `Promise<TNewResponse>` - The response from your custom fetcher
+    - Returns `Promise<TNewResponse>` - The response from your custom fetcher
 
 **Use cases:**
 
@@ -454,8 +454,8 @@ Configure a dummy fetcher that returns mock data instead of making real HTTP req
 **Parameters:**
 
 - `dummyData` - Can be:
-  - **Static value**: A value or object to return directly
-  - **Function**: A function that receives `FetcherOptions<TBody>` and returns mock data
+    - **Static value**: A value or object to return directly
+    - **Function**: A function that receives `FetcherOptions<TBody>` and returns mock data
 
 ::: info Note
 `withDummyFetcher` does not change the response type - it uses the type from `withFetcher`. If you need to change the response type, use `withFetcher<TNewResponseType>()` instead.
@@ -542,8 +542,8 @@ export default backendHandlerBuilder()
 **Parameters:**
 
 - `fn(response)` - A transformer function
-  - `response` - The response from the previous transformation or fetcher
-  - Returns `Promise<TMap>` - The transformed response
+    - `response` - The response from the previous transformation or fetcher
+    - Returns `Promise<TMap>` - The transformed response
 
 **Use cases:**
 

@@ -88,8 +88,8 @@ To create a GitHub token for the feedback control:
 3. Give it a descriptive name (e.g., "Feedback Control")
 4. Select only repositories and add you repository
 5. Select the following permissions:
-   - ✅ `contents` (read and write content)
-   - ✅ `issues` (read and write issues)
+    - ✅ `contents` (read and write content)
+    - ✅ `issues` (read and write issues)
 6. Click **Generate token**
 7. Copy the token immediately (you won't see it again)
 
@@ -173,24 +173,24 @@ Users click on the emoji to select their rating, providing quick sentiment analy
 The feedback form includes:
 
 1. **Rating Selection** (Required)
-   - Five emoji buttons for quick rating selection
-   - Visual feedback when selected (highlighted border and background)
+    - Five emoji buttons for quick rating selection
+    - Visual feedback when selected (highlighted border and background)
 
 2. **Message** (Required)
-   - Multi-line text area for detailed feedback
-   - Placeholder text guides users
-   - Minimum validation to ensure meaningful feedback
+    - Multi-line text area for detailed feedback
+    - Placeholder text guides users
+    - Minimum validation to ensure meaningful feedback
 
 3. **Email** (Optional)
-   - Email input for follow-up contact
-   - Email format validation
-   - Optional: users can leave blank for anonymous feedback
+    - Email input for follow-up contact
+    - Email format validation
+    - Optional: users can leave blank for anonymous feedback
 
 4. **File Attachments** (Optional)
-   - Upload up to 2 files
-   - Maximum file size: 75MB per file
-   - Drag-and-drop support
-   - File type validation
+    - Upload up to 2 files
+    - Maximum file size: 75MB per file
+    - Drag-and-drop support
+    - File type validation
 
 ### Validation
 
@@ -200,9 +200,9 @@ The feedback control uses Zod for comprehensive form validation:
 - **Message**: Required, trimmed to ensure non-empty content
 - **Email**: Valid email format if provided
 - **Attachments**:
-  - Maximum 2 files
-  - Maximum 75MB per file
-  - File size validation before upload
+    - Maximum 2 files
+    - Maximum 75MB per file
+    - File size validation before upload
 
 ## API Endpoint
 

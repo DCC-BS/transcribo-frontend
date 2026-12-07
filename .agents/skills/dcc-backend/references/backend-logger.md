@@ -73,9 +73,9 @@ The logger is configured via environment variables:
 ### Development vs Production
 
 - **Development** (`IS_PROD` not `true`): Colored console output for readability.
-  - **Traceback Styles**:
-    - **`focused` (default)**: Shows the full Rich traceback but only displays local variables for frames identified as "user code" (based on `LOGGER_USER_CODE_PATHS`). This reduces noise from library internals.
-    - **`rich`**: Shows the full Rich traceback with local variables displayed for **all** frames, including third-party libraries. This is more verbose but useful for deep debugging.
+    - **Traceback Styles**:
+        - **`focused` (default)**: Shows the full Rich traceback but only displays local variables for frames identified as "user code" (based on `LOGGER_USER_CODE_PATHS`). This reduces noise from library internals.
+        - **`rich`**: Shows the full Rich traceback with local variables displayed for **all** frames, including third-party libraries. This is more verbose but useful for deep debugging.
 - **Production** (`IS_PROD=true`): JSON output for log aggregation tools like fluentbit. Tracebacks are handled structurally within the JSON output.
 
 ## Usage
