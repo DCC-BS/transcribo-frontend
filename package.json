@@ -1,6 +1,6 @@
 {
     "name": "transcribo-frontend",
-    "version": "2.2.6",
+    "version": "2.2.7",
     "private": true,
     "scripts": {
         "dev": "varlock run -- nuxt dev",
@@ -25,7 +25,7 @@
     },
     "dependencies": {
         "@dcc-bs/audio-recorder.bs.js": "2.3.3",
-        "@dcc-bs/common-ui.bs.js": "2.2.5",
+        "@dcc-bs/common-ui.bs.js": "2.2.7",
         "@dcc-bs/communication.bs.js": "0.1.5",
         "@dcc-bs/event-system.bs.js": "^1.4.6",
         "@ffmpeg/ffmpeg": "^0.12.15",
