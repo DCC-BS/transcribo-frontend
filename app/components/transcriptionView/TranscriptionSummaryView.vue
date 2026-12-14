@@ -172,8 +172,8 @@ async function handleGenerateSummary(): Promise<void> {
                             <UButton
                                 :icon="
                                     copied
-                                        ? 'i-lucide-clipboard-check'
-                                        : 'i-lucide-clipboard'
+                                        ? 'i-lucide-copy-check'
+                                        : 'i-lucide-copy'
                                 "
                                 variant="ghost"
                                 color="neutral"

@@ -395,7 +395,7 @@ async function seekFromClick(
             <UButton
                 v-if="displayedSegments.length > 0"
                 id="viewer-copy-transcript"
-                :icon="copied ? 'i-lucide-clipboard-check' : 'i-lucide-clipboard'"
+                :icon="copied ? 'i-lucide-copy-check' : 'i-lucide-copy'"
                 color="primary"
                 variant="soft"
                 :title="copied ? t('viewer.copied') : t('viewer.copy')"
