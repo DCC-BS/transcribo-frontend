@@ -87,9 +87,8 @@ function handleDeleteClick(transcriptionId: string): void {
                 thead: 'bg-muted',
                 th: 'px-5 py-2.5 text-[0.72rem] font-medium text-dimmed',
                 td: 'px-5 py-3 text-[0.88rem]',
-                tr: 'cursor-pointer',
+                tr: 'relative hover:bg-muted',
             }"
-            @select="(_event, row) => navigateTo(`/transcription/${row.original.id}`)"
         >
             <template #name-cell="{ row }">
                 <div class="flex min-w-0 items-center gap-3">
@@ -100,7 +99,7 @@ function handleDeleteClick(transcriptionId: string): void {
                     </span>
                     <NuxtLink
                         :to="`/transcription/${row.original.id}`"
-                        class="truncate font-medium text-default"
+                        class="truncate font-medium text-default after:absolute after:inset-0"
                         :title="row.original.name"
                     >
                         {{ row.original.name }}
@@ -113,8 +112,9 @@ function handleDeleteClick(transcriptionId: string): void {
                     variant="ghost"
                     color="error"
                     size="sm"
+                    class="relative"
                     :title="t('transcription.actions.delete')"
-                    @click.stop="handleDeleteClick(row.original.id)"
+                    @click="handleDeleteClick(row.original.id)"
                 />
             </template>
             <template #empty>
